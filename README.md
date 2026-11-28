@@ -1,7 +1,7 @@
 # Project General Kalani – 3D Design
 
 <p align="center">
-  <img src="updates/kalani-head.jpg" alt="General Kalani head" width="500">
+  <img src="Updates/kalani-head.jpg" alt="General Kalani head" width="500">
 </p>
 
 A 3D model of a talking and moving bust of an ST-series military strategic analysis and tactics droid serving the Confederacy of Independent Systems.
@@ -13,10 +13,10 @@ kalani-3d/
 │
 ├── FreeCAD/
     ├──External files/
-    ├──Head
-    ├──HW-Schematics
-    ├──Ideas-Testing
-    ├──Neck-Pedestal
+    ├──Head/
+    ├──HW-Schematics/
+    ├──Ideas-Testing/
+    ├──Neck-Pedestal/
     └──Templates
 ├── Renders/
 ├── Documentation/
@@ -97,7 +97,7 @@ These files are not original designs of Project General Kalani.
 
 ## Development Updates
 
-Progress photographs, design iterations and development documentation can be found in the `Updates/` directory.
+Progress photos, design iterations and development documentation can be found in the `Updates/` directory.
 
 ---
 
