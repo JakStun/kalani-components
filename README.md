@@ -1,7 +1,7 @@
 # Project General Kalani – 3D Design
 
 <p align="center">
-  <img src="Updates/kalani-head.jpg" alt="General Kalani head" width="500">
+  <img src="Updates/kalani-head.png" alt="General Kalani head" width="500">
 </p>
 
 A 3D model of a talking and moving bust of an ST-series military strategic analysis and tactics droid serving the Confederacy of Independent Systems.
