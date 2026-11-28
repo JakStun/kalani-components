@@ -9,7 +9,7 @@ This document lists the hardware components used in Project General Kalani, thei
 | Servos | STS3215 servos + Adapter A | €35 |
 | Microphones | 2× Adafruit I2S MEMS Microphone Breakout – SPH0645LM4H | €18 |
 | Wiring | Dupont cables and other wiring | ~€25 |
-| Presence Sensors | LD2410, LD2410C and LD2450 | €30 |
+| Presence Sensors | LD2410, 3x LD2410C, LD2450 and C4001 | €50 |
 | Camera | Raspberry Pi Camera Module V2 | €16.50 |
 | Speakers | Adafruit 4 Ω 3 W speakers | €10 |
 | Audio Amplifiers | 2× MAX98357A I2S Mono Amplifier 3W | €20 |
@@ -72,7 +72,6 @@ The following equipment was used during development but is not included in the c
 | Raspberry Pi 4 | Not included |
 | JBL Flip 3 | Not included |
 | Power bank | Not included |
-| STS3215 servos and Adapter A | Not included |
 
 **Known minimum expenditure: approximately €235.50–€240.50**, excluding the Raspberry Pi, speakers already owned and power bank.
 
